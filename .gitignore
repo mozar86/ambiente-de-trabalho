@@ -1,0 +1,6 @@
+# Chaves e segredos NUNCA entram no repositório.
+.env
+*.env
+chaves.env
+*.key
+*.pem
